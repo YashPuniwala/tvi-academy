@@ -1,0 +1,106 @@
+{
+  "hash": "001cbb91",
+  "configHash": "0142ceb6",
+  "lockfileHash": "e771a84f",
+  "browserHash": "c20d3a4e",
+  "optimized": {
+    "@radix-ui/react-accordion": {
+      "src": "../../node_modules/@radix-ui/react-accordion/dist/index.mjs",
+      "file": "@radix-ui_react-accordion.js",
+      "fileHash": "8564cf6a",
+      "needsInterop": false
+    },
+    "@radix-ui/react-checkbox": {
+      "src": "../../node_modules/@radix-ui/react-checkbox/dist/index.mjs",
+      "file": "@radix-ui_react-checkbox.js",
+      "fileHash": "48e751da",
+      "needsInterop": false
+    },
+    "@radix-ui/react-dialog": {
+      "src": "../../node_modules/@radix-ui/react-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-dialog.js",
+      "fileHash": "12c9f25f",
+      "needsInterop": false
+    },
+    "@radix-ui/react-select": {
+      "src": "../../node_modules/@radix-ui/react-select/dist/index.mjs",
+      "file": "@radix-ui_react-select.js",
+      "fileHash": "15934aae",
+      "needsInterop": false
+    },
+    "@radix-ui/react-tabs": {
+      "src": "../../node_modules/@radix-ui/react-tabs/dist/index.mjs",
+      "file": "@radix-ui_react-tabs.js",
+      "fileHash": "c1d87850",
+      "needsInterop": false
+    },
+    "framer-motion": {
+      "src": "../../node_modules/framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "604cd96d",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.mjs",
+      "file": "lucide-react.js",
+      "fileHash": "96a6500d",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "e4cba0a9",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "4f192916",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "3eddc300",
+      "needsInterop": false
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "2f1f9f75",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-2MXYLBH6": {
+      "file": "chunk-2MXYLBH6.js"
+    },
+    "chunk-DZRFV4OF": {
+      "file": "chunk-DZRFV4OF.js"
+    },
+    "chunk-SVOCAJEN": {
+      "file": "chunk-SVOCAJEN.js"
+    },
+    "chunk-NDAPVP7O": {
+      "file": "chunk-NDAPVP7O.js"
+    },
+    "chunk-XJLD7MUC": {
+      "file": "chunk-XJLD7MUC.js"
+    },
+    "chunk-PH56AE45": {
+      "file": "chunk-PH56AE45.js"
+    },
+    "chunk-AM3YN5YQ": {
+      "file": "chunk-AM3YN5YQ.js"
+    },
+    "chunk-LGNARD5K": {
+      "file": "chunk-LGNARD5K.js"
+    },
+    "chunk-A4MEDAQF": {
+      "file": "chunk-A4MEDAQF.js"
+    },
+    "chunk-HUOGFTF4": {
+      "file": "chunk-HUOGFTF4.js"
+    }
+  }
+}
