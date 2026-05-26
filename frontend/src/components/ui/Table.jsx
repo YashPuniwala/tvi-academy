@@ -5,7 +5,7 @@ const headers = ["Cohort", "Deadline", "Starts", "Ends"];
 export default function Table({ rows }) {
   return (
     <motion.div
-      className="mt-10 overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-950"
+      className="mt-10 overflow-hidden rounded-3xl border border-zinc-700/60 bg-[#1a1a1a]"
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}

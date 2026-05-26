@@ -5,7 +5,7 @@ import { yellow } from "../../data/constants";
 
 export default function Pillars() {
   return (
-    <section className="bg-zinc-950 py-14 md:py-24">
+    <section className="bg-[#151515] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Three Pillars"
@@ -16,7 +16,7 @@ export default function Pillars() {
           {["Real Agency", "Real Clients", "Real Mentors"].map((p, i) => (
             <motion.div
               key={p}
-              className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black p-6 sm:p-8"
+              className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] p-6 sm:p-8"
               initial={{ opacity: 0, rotateY: -35, y: 30 }}
               whileInView={{ opacity: 1, rotateY: 0, y: 0 }}
               viewport={{ once: true }}

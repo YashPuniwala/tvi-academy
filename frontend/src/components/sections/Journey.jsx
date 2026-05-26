@@ -10,7 +10,7 @@ const points = [
 
 export default function Journey() {
   return (
-    <section className="bg-zinc-950 py-14 md:py-24">
+    <section className="bg-[#151515] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Journey"

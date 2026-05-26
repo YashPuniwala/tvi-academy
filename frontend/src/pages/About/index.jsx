@@ -12,7 +12,7 @@ import { img } from "../../data/images";
 export default function About() {
   return (
     <main className="pt-16 sm:pt-24">
-      <section className="bg-black py-12 sm:py-20">
+      <section className="bg-[#0f0f0f] py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-5">
           <SectionIntro
             label="About Us"
@@ -23,7 +23,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="bg-zinc-950 py-14 md:py-24">
+      <section className="bg-[#151515] py-14 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-8 sm:gap-12 px-4 sm:px-5 md:grid-cols-[.9fr_1.1fr]">
           <blockquote className="border-l-4 border-yellow-300 pl-5 sm:pl-6 font-syne text-2xl sm:text-4xl font-extrabold leading-tight text-white">
             We've helped 200+ brands grow. Now we're teaching exactly how.
@@ -52,7 +52,7 @@ export default function About() {
 
       <StatsBar />
 
-      <section className="bg-black py-14 md:py-24">
+      <section className="bg-[#0f0f0f] py-14 md:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-8 sm:gap-12 px-4 sm:px-5 md:grid-cols-2">
           <MotionImage src={img.varanasi} alt="Varanasi cityscape" />
           <div>

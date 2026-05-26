@@ -26,7 +26,7 @@ const items = [
 
 export default function HowYouLearn() {
   return (
-    <section className="bg-zinc-950 py-14 md:py-24">
+    <section className="bg-[#151515] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="How You Learn"
@@ -37,7 +37,7 @@ export default function HowYouLearn() {
           {items.map(([title, image, Icon, copy], i) => (
             <motion.div
               key={title}
-              className="group overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black hover:border-yellow-300"
+              className="group overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] hover:border-yellow-300"
               initial={{ opacity: 0, y: 60, scale: 0.92 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}

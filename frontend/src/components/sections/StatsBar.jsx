@@ -10,7 +10,7 @@ const stats = [
 
 export default function StatsBar() {
   return (
-    <section className="border-t border-yellow-300 bg-zinc-950 py-8 sm:py-10">
+    <section className="border-t border-yellow-300 bg-[#151515] py-8 sm:py-10">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 sm:px-5 sm:gap-6 md:grid-cols-4">
         {stats.map(([num, label], i) => (
           <motion.div

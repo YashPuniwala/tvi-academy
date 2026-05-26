@@ -128,7 +128,7 @@ export default function ProgramCard({ type, listing = false }) {
             </div>
             <motion.p
               key={track}
-              className="mt-3 rounded-xl border border-zinc-800 bg-black p-3 text-xs text-zinc-300 sm:rounded-2xl sm:p-4 sm:text-sm"
+              className="mt-3 rounded-xl border border-zinc-700/60 bg-[#111111] p-3 text-xs text-zinc-300 sm:rounded-2xl sm:p-4 sm:text-sm"
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
             >
@@ -160,7 +160,7 @@ export default function ProgramCard({ type, listing = false }) {
         y: -5,
         boxShadow: `0 24px 70px ${isFoundation ? "rgba(250,204,21,.12)" : "rgba(109,40,217,.22)"}`,
       }}
-      className="group overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-950 transition sm:rounded-[2rem] hover:border-zinc-700"
+      className="group overflow-hidden rounded-2xl border border-zinc-700/60 bg-[#1a1a1a] transition sm:rounded-[2rem] hover:border-zinc-600"
     >
       <Link
         to={`/programs/${type}`}

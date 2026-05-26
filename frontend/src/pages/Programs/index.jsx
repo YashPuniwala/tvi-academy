@@ -11,7 +11,7 @@ import ScrollToTop from "../../components/ui/scrollToTop";
 function Fees() {
   return (
     <motion.section
-      className="rounded-2xl sm:rounded-[2rem] border border-zinc-800 bg-black p-6 sm:p-8"
+      className="rounded-2xl sm:rounded-[2rem] border border-zinc-700/60 bg-[#111111] p-6 sm:p-8"
       initial={{ opacity: 0, y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -49,7 +49,7 @@ export default function ProgramsPage() {
   return (
     <main className="pt-16 sm:pt-24">
       <ScrollToTop />
-      <section className="bg-black py-12 sm:py-20">
+      <section className="bg-[#0f0f0f] py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-5">
           <SectionIntro
             label="Programs"
@@ -73,7 +73,7 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      <section className="bg-zinc-950 py-10 sm:py-16">
+      <section className="bg-[#151515] py-10 sm:py-16">
         <div className="mx-auto max-w-7xl space-y-5 sm:space-y-8 px-4 sm:px-5">
           <div id="foundation">
             <ProgramCard type="foundation" listing />

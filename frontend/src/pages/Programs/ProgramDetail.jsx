@@ -20,7 +20,7 @@ import WordHeadline from "../../components/ui/WordHeadline";
 function InfoColumn({ title, items, dir }) {
   return (
     <motion.div
-      className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black p-6 sm:p-8"
+      className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] p-6 sm:p-8"
       initial={{ opacity: 0, x: dir === "left" ? -60 : 60 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
@@ -52,7 +52,7 @@ function Curriculum({ groups }) {
         <Accordion.Item
           key={g[0]}
           value={`${i}`}
-          className="overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-800 bg-zinc-950"
+          className="overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#1a1a1a]"
         >
           <Accordion.Trigger className="flex w-full items-center justify-between p-4 sm:p-6 text-left font-syne text-lg sm:text-2xl font-bold text-white">
             <span>{g[0]}</span>
@@ -68,7 +68,7 @@ function Curriculum({ groups }) {
                 {g[1].map((w, idx) => (
                   <motion.div
                     key={w[0]}
-                    className="group relative rounded-xl sm:rounded-2xl border border-zinc-800 bg-black p-4 sm:p-5 hover:border-yellow-300"
+                    className="group relative rounded-xl sm:rounded-2xl border border-zinc-700/60 bg-[#111111] p-4 sm:p-5 hover:border-yellow-300"
                     initial={{ opacity: 0, y: 18 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -127,7 +127,7 @@ function Outcomes({ advanced }) {
         ],
       ];
   return (
-    <section className="bg-zinc-950 py-14 md:py-24">
+    <section className="bg-[#151515] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Outcomes"
@@ -140,7 +140,7 @@ function Outcomes({ advanced }) {
           {items.map((o, i) => (
             <motion.div
               key={o[0]}
-              className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black p-5 sm:p-7"
+              className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] p-5 sm:p-7"
               initial={{ opacity: 0, y: 40, scale: 0.93 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
@@ -240,11 +240,11 @@ export default function ProgramDetail() {
   return (
     <main>
       {/* Hero */}
-      <section className="relative flex min-h-[70vh] sm:min-h-screen items-center overflow-hidden bg-black pt-16 sm:pt-24">
+      <section className="relative flex min-h-[70vh] sm:min-h-screen items-center overflow-hidden bg-[#0f0f0f] pt-16 sm:pt-24">
         <motion.div
           className="absolute right-0 top-0 h-full w-full bg-cover bg-center md:w-1/2"
           style={{
-            backgroundImage: `linear-gradient(90deg,#000,rgba(0,0,0,.2)),url(${data.image})`,
+            backgroundImage: `linear-gradient(90deg,#0f0f0f,rgba(15,15,15,.2)),url(${data.image})`,
           }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 0.7 }}
@@ -272,7 +272,7 @@ export default function ProgramDetail() {
             {data.meta.map((m) => (
               <span
                 key={m}
-                className="rounded-full border border-zinc-700 bg-black/60 px-3 py-1 text-xs sm:text-sm text-zinc-200"
+                className="rounded-full border border-zinc-700/60 bg-[#111111]/60 px-3 py-1 text-xs sm:text-sm text-zinc-200"
               >
                 {m}
               </span>
@@ -288,7 +288,7 @@ export default function ProgramDetail() {
       </section>
 
       {/* Who it's for + Graduate as */}
-      <section className="bg-zinc-950 py-14 md:py-24">
+      <section className="bg-[#151515] py-14 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-5 sm:gap-8 px-4 sm:px-5 grid-cols-1 md:grid-cols-2">
           <InfoColumn title="Who This Is For" items={data.suited} dir="left" />
           <InfoColumn
@@ -300,7 +300,7 @@ export default function ProgramDetail() {
       </section>
 
       {/* Curriculum — sticky left + scrolling right on desktop */}
-      <section className="bg-black py-14 md:py-24">
+      <section className="bg-[#0f0f0f] py-14 md:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-5">
           {/* Mobile/tablet: normal layout */}
           <div className="block lg:hidden">
@@ -379,7 +379,7 @@ export default function ProgramDetail() {
       <Outcomes advanced={key === "advanced"} />
 
       {/* Admission Details */}
-      <section className="bg-black py-14 md:py-24">
+      <section className="bg-[#0f0f0f] py-14 md:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-5">
           <SectionIntro
             label="Admission Details"
@@ -392,7 +392,7 @@ export default function ProgramDetail() {
       </section>
 
       {/* Final CTA */}
-      <section className="bg-zinc-950 py-14 md:py-24">
+      <section className="bg-[#151515] py-14 md:py-24">
         <motion.div
           className="mx-auto max-w-4xl px-4 sm:px-5 text-center"
           initial={{ opacity: 0, scale: 0.95 }}

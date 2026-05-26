@@ -6,7 +6,7 @@ import { img } from "../../data/images";
 
 export default function Approach() {
   return (
-    <section id="approach" className="bg-black py-14 md:py-24">
+    <section id="approach" className="bg-[#0f0f0f] py-14 md:py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-8 sm:gap-12 px-4 sm:px-5 md:grid-cols-2">
         <motion.div>
           <Label>Our Approach</Label>

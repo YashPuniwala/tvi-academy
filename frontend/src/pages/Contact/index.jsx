@@ -169,7 +169,7 @@ function ContactForm() {
   return (
     <motion.form
       onSubmit={handleSubmit}
-      className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black p-5 sm:p-7"
+      className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] p-5 sm:p-7"
       initial={{ opacity: 0, x: 45 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
@@ -382,7 +382,7 @@ export default function Contact() {
   return (
     <main className="pt-16 sm:pt-24">
 
-      <section className="bg-black py-12 sm:py-20">
+      <section className="bg-[#0f0f0f] py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-5">
 
           <SectionIntro
@@ -395,7 +395,7 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="bg-zinc-950 py-10 sm:py-16">
+      <section className="bg-[#151515] py-10 sm:py-16">
         <div className="mx-auto grid max-w-7xl gap-5 sm:gap-8 px-4 sm:px-5 md:grid-cols-2">
 
           <div className="space-y-3 sm:space-y-4">
@@ -428,7 +428,7 @@ export default function Contact() {
               ([Icon, title, copy], i) => (
                 <motion.div
                   key={title}
-                  className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-black p-5 sm:p-6"
+                  className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#111111] p-5 sm:p-6"
                   initial={{
                     opacity: 0,
                     x: -30,

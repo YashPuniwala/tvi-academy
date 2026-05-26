@@ -26,7 +26,7 @@ export default function Home() {
   return (
     <main>
       {/* ── Hero ── */}
-      <section className="relative overflow-hidden bg-black pt-16 sm:pt-20 md:pt-28">
+      <section className="relative overflow-hidden bg-[#0f0f0f] pt-16 sm:pt-20 md:pt-28">
         {/* Purple glow orb */}
         <div className="pointer-events-none absolute left-[-10%] top-0 h-[350px] w-[350px] rounded-full bg-violet-700/25 blur-[120px] sm:h-[550px] sm:w-[550px]" />
         <div className="pointer-events-none absolute right-[-5%] bottom-0 h-[250px] w-[250px] rounded-full bg-violet-900/20 blur-[100px] sm:h-[400px] sm:w-[400px]" />
@@ -39,7 +39,7 @@ export default function Home() {
             {/* Left — text */}
             <div>
               <motion.div
-                className="mb-4 inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950/80 px-3 py-1.5 text-xs text-zinc-300 sm:mb-5 sm:px-4 sm:py-2 sm:text-sm"
+                className="mb-4 inline-flex items-center gap-2 rounded-full border border-zinc-700/60 bg-[#1a1a1a]/80 px-3 py-1.5 text-xs text-zinc-300 sm:mb-5 sm:px-4 sm:py-2 sm:text-sm"
                 initial={{ opacity: 0, x: -24 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5 }}
@@ -93,7 +93,7 @@ export default function Home() {
             {/* Right — hero image (visible on ALL screens, smaller on mobile) */}
             <div className="relative">
               <motion.div
-                className="relative overflow-hidden rounded-2xl border border-zinc-800/60 bg-zinc-950 sm:rounded-3xl"
+                className="relative overflow-hidden rounded-2xl border border-zinc-700/50 bg-[#1a1a1a] sm:rounded-3xl"
                 initial={{ opacity: 0, x: 60, scale: 0.96 }}
                 animate={{ opacity: 1, x: 0, scale: 1 }}
                 transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}
@@ -109,7 +109,7 @@ export default function Home() {
 
               {/* Floating stat badge */}
               <motion.div
-                className="absolute -bottom-3 -left-2 rounded-xl border border-yellow-300/40 bg-black/90 px-3 py-2.5 backdrop-blur sm:-bottom-4 sm:-left-4 sm:rounded-2xl sm:px-4 sm:py-3"
+                className="absolute -bottom-3 -left-2 rounded-xl border border-yellow-300/40 bg-[#111111]/95 px-3 py-2.5 backdrop-blur sm:-bottom-4 sm:-left-4 sm:rounded-2xl sm:px-4 sm:py-3"
                 initial={{ opacity: 0, scale: 0.75, y: 20 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 transition={{ delay: 1, type: "spring" }}

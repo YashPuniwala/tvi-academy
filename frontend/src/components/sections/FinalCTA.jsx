@@ -7,7 +7,7 @@ import { useEnroll } from "../../context/EnrollContext";
 export default function FinalCTA({ text = "Ready to Build Your Career in Marketing?" }) {
   const { openEnroll } = useEnroll();
   return (
-    <section className="bg-zinc-950 py-14 md:py-24">
+    <section className="bg-[#151515] py-14 md:py-24">
       <motion.div
         className="mx-auto max-w-5xl px-4 sm:px-5 text-center"
         initial={{ opacity: 0, y: 35 }}

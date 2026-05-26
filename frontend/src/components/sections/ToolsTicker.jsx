@@ -41,7 +41,7 @@ const defaultRows = [
 export default function ToolsTicker({ filtered }) {
   const rows = filtered ? [filtered] : defaultRows;
   return (
-    <section className="overflow-hidden bg-black py-14 md:py-24">
+    <section className="overflow-hidden bg-[#0f0f0f] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Tools"
@@ -61,7 +61,7 @@ export default function ToolsTicker({ filtered }) {
               {[...r, ...r, ...r].map((t, i) => (
                 <span
                   key={`${t}-${i}`}
-                  className="inline-flex items-center gap-2 rounded-full border border-zinc-800 bg-zinc-950 px-3 sm:px-5 py-2 sm:py-3 text-sm text-zinc-200 whitespace-nowrap"
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-700/60 bg-[#1a1a1a] px-3 sm:px-5 py-2 sm:py-3 text-sm text-zinc-200 whitespace-nowrap"
                 >
                   <span
                     className={`h-2 w-2 shrink-0 rounded-full ${idx === 1 ? "bg-violet-500" : idx === 2 ? "bg-zinc-500" : "bg-yellow-300"}`}

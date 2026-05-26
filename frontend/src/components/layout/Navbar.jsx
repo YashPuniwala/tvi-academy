@@ -7,11 +7,11 @@ import { useEnroll } from "../../context/EnrollContext";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const [shadow, setShadow] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const { openEnroll } = useEnroll();
 
   useEffect(() => {
-    const on = () => setShadow(scrollY > 80);
+    const on = () => setScrolled(scrollY > 40);
     addEventListener("scroll", on);
     return () => removeEventListener("scroll", on);
   }, []);
@@ -58,7 +58,11 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 border-b border-zinc-900/80 bg-black/80 backdrop-blur-xl transition-shadow ${shadow ? "shadow-[0_12px_40px_rgba(0,0,0,0.55)]" : ""}`}
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-500 ease-in-out ${
+        scrolled
+          ? "border-zinc-800/50 bg-[#0f0f0f]/90 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.6)]"
+          : "border-transparent bg-transparent"
+      }`}
     >
       <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between px-4 sm:px-5">
         <Link to="/">
@@ -101,7 +105,7 @@ export default function Navbar() {
       <AnimatePresence initial={false}>
         {open && (
           <motion.div
-            className="overflow-hidden border-t border-zinc-800/60 bg-zinc-950/95 backdrop-blur-xl md:hidden"
+            className="overflow-hidden border-t border-zinc-800/40 bg-[#0f0f0f]/95 backdrop-blur-xl md:hidden"
             initial={{ height: 0 }}
             animate={{ height: "auto" }}
             exit={{ height: 0 }}

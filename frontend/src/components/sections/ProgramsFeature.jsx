@@ -6,7 +6,7 @@ import { useEnroll } from "../../context/EnrollContext";
 export default function ProgramsFeature() {
   const { openEnroll } = useEnroll();
   return (
-    <section className="relative overflow-hidden bg-zinc-950 py-14 md:py-24">
+    <section className="relative overflow-hidden bg-[#151515] py-14 md:py-24">
       {/* Subtle purple orb behind the cards */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[500px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-800/10 blur-[140px]" />
 

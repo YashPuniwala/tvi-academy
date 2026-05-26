@@ -17,7 +17,7 @@ const fadeUp = {
 function Social({ icon }) {
   return (
     <motion.a
-      className="flex h-11 w-11 items-center justify-center rounded-full border border-zinc-800 text-yellow-300 hover:border-yellow-300 cursor-pointer"
+      className="flex h-11 w-11 items-center justify-center rounded-full border border-zinc-700/60 text-yellow-300 hover:border-yellow-300 cursor-pointer"
       whileHover={{ y: -4, boxShadow: "0 12px 30px rgba(250,204,21,.18)" }}
     >
       {icon}
@@ -38,7 +38,7 @@ function FooterLink({ to, children }) {
 
 export default function Footer() {
   return (
-    <footer className="border-t border-zinc-900 bg-black">
+    <footer className="border-t border-zinc-800/40 bg-[#0f0f0f]" style={{background: "linear-gradient(to bottom, #151515, #0f0f0f)"}}>
       <div className="mx-auto max-w-7xl px-4 sm:px-5 py-10 sm:py-14">
         <div className="grid gap-8 sm:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1.1fr]">
           <motion.div
@@ -109,7 +109,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 border-t border-zinc-900 px-4 sm:px-5 py-5 text-sm text-zinc-500 sm:flex-row">
+      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 border-t border-zinc-800/40 px-4 sm:px-5 py-5 text-sm text-zinc-500 sm:flex-row">
         <span>© 2026 TVI Academy · Built by The Viral Ideas</span>
         <span className="flex gap-5">
           <a className="hover:text-zinc-300 cursor-pointer">Privacy Policy</a>

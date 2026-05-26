@@ -4,10 +4,10 @@ import SectionIntro from "../ui/SectionIntro";
 
 export default function AgencyTrack() {
   return (
-    <section className="bg-black py-14 md:py-24">
+    <section className="bg-[#0f0f0f] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <motion.div
-          className="rounded-2xl sm:rounded-[2rem] border border-zinc-800 border-t-yellow-300 bg-zinc-950 p-6 sm:p-8"
+          className="rounded-2xl sm:rounded-[2rem] border border-zinc-700/60 border-t-yellow-300 bg-[#1a1a1a] p-6 sm:p-8"
           initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

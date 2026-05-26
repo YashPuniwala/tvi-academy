@@ -18,7 +18,7 @@ export default function Splash() {
     <AnimatePresence>
       {show && (
         <motion.div
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-black"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#0f0f0f]"
           exit={{ y: "-100%" }}
           transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
         >
@@ -29,7 +29,7 @@ export default function Splash() {
           >
             <Logo className="scale-125" />
           </motion.div>
-          <div className="mt-10 h-1 w-72 overflow-hidden rounded-full bg-zinc-900">
+          <div className="mt-10 h-1 w-72 overflow-hidden rounded-full bg-[#1a1a1a]">
             <motion.div
               className="h-full bg-yellow-300"
               initial={{ width: 0 }}

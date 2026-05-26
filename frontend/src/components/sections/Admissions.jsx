@@ -10,7 +10,7 @@ const rows = [
 
 export default function Admissions() {
   return (
-    <section id="admissions" className="bg-black py-14 md:py-24">
+    <section id="admissions" className="bg-[#0f0f0f] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Admissions"
@@ -26,7 +26,7 @@ export default function Admissions() {
           ].map((s, i) => (
             <motion.div
               key={s}
-              className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-800 bg-zinc-950 p-5 sm:p-7"
+              className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#1a1a1a] p-5 sm:p-7"
               initial={{ opacity: 0, y: 45 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

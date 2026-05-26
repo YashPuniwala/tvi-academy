@@ -12,7 +12,7 @@ const items = [
 
 export default function Personas() {
   return (
-    <section className="bg-black py-14 md:py-24">
+    <section className="bg-[#0f0f0f] py-14 md:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-5">
         <SectionIntro
           label="Who Is This For"
@@ -23,7 +23,7 @@ export default function Personas() {
           {items.map(([title, Icon], i) => (
             <motion.div
               key={title}
-              className="rounded-2xl sm:rounded-3xl border border-zinc-800 bg-zinc-950 p-4 sm:p-5 hover:border-yellow-300"
+              className="rounded-2xl sm:rounded-3xl border border-zinc-700/60 bg-[#1a1a1a] p-4 sm:p-5 hover:border-yellow-300"
               initial={{ opacity: 0, x: -120 + i * 14, rotate: -4 + i }}
               whileInView={{ opacity: 1, x: 0, rotate: 0 }}
               viewport={{ once: true }}
