@@ -1,4 +1,4 @@
-import Contact from "../models/Contact.js";
+import Contact from "../models/contact.js";
 import { sendEmail } from "../utils/emailjs.js";
 
 export const sendContactEmail = async (req, res) => {
