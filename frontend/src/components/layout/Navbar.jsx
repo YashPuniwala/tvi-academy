@@ -36,7 +36,7 @@ export default function Navbar() {
       end={to === "/"}
       onClick={() => setOpen(false)}
       className={({ isActive }) =>
-        `relative px-2 py-3 text-sm font-medium transition hover:text-yellow-300 min-h-[44px] flex items-center ${
+        `relative px-3 py-3 text-[15px] font-medium transition hover:text-yellow-300 min-h-[44px] flex items-center ${
           isActive ? "text-white" : "text-zinc-300"
         }`
       }
@@ -64,9 +64,9 @@ export default function Navbar() {
           : "border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between px-4 sm:px-5">
+      <div className="mx-auto flex h-20 sm:h-24 max-w-7xl items-center justify-between px-4 sm:px-6">
         <Link to="/">
-          <Logo className="scale-50 origin-left" />
+          <Logo className="scale-[0.72] origin-left sm:scale-[0.82]" />
         </Link>
         <nav className="hidden items-center gap-1 md:flex">{navLinks}</nav>
         <div className="hidden md:block">
