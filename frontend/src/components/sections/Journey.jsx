@@ -144,6 +144,7 @@ export default function Journey() {
           label="Journey"
           title="Six Months Can Change Your Direction."
           highlight="Six"
+          align="center"
         />
 
         {/* Desktop: alternating timeline */}
